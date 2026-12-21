@@ -20,6 +20,9 @@ npm start
 ```
 Open `http://localhost:3456`.
 
+### Vercel Storage
+On Vercel, the app stores SQLite data in the writable temporary directory so the serverless function can start. This storage is not durable and may be cleared when an instance restarts, so do not rely on it for saved study progress.
+
 ### Optional Cloud & AI Configuration
 1. Copy `.env.example` to `.env`.
 2. For **Supabase**, set `SUPABASE_URL` and `SUPABASE_KEY` in `.env`, then run `supabase/schema.sql` in your Supabase SQL Editor.
